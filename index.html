@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<script>
+const passcode = "529878"; //这里123456改成你自己的访问密码
+let code = prompt("请输入访问密码：");
+if(code !== passcode){
+    document.body.innerHTML = "<h2>密码错误，禁止访问</h2>";
+}else{
+    window.location.href="filelist.html";
+}
+</script>
+</html>
